@@ -1,0 +1,8 @@
+def appliquer_remise(prix:float,taux:float)->float:
+ if (taux < 0 or taux > 1):
+  raise ValueError("Erreur")
+ if prix<0 :
+  raise TypeError("Erreur")
+ return round(prix*(1-taux))
+taux =appliquer_remise(120.0,0.1)
+print(taux)
